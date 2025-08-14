@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Hi, I'm Akhil 👋</h1>
+        <p>Data Science Student | Web Dev | Python Enthusiast</p>
+        <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Profile" class="profile-pic">
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I’m a passionate developer who loves building real-world applications using Python, Flask, and modern web technologies.</p>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li>Food Fantasy - MERN-based food ordering app</li>
+            <li>Secrets Telling - Fun anonymous sharing website</li>
+            <li>Weather App - ES6 + OpenWeatherMap API</li>
+        </ul>
+    </section>
+
+    <footer>
+        <a href="/contact">Contact Me</a>
+    </footer>
+</body>
+</html>
